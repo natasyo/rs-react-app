@@ -1,0 +1,26 @@
+.search-control{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.search-control_input{
+    flex: 1;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+    height: 35px;
+    font-size: 16px;
+    color: #555;
+    border-radius: 0;
+    padding: 0 16px;
+}
+
+.search-control_button{
+    height: 35px;
+    width: 100px;
+    border: none;
+    background-color: #007bff;
+    font-size: 16px;
+    color: white;
+}

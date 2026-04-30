@@ -4,10 +4,8 @@ class TopControls extends Component {
     render() {
         return (
             <div className='search-control'>
-
-                    <input type="text"/>
-
-                <button>Search</button>
+                    <input type="text" className="search-control_input"/>
+                <button className="search-control_button">Search</button>
             </div>
         );
     }
