@@ -1,0 +1,14 @@
+.results {
+  padding: 8px;
+}
+.reuslts__items {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+.results__cell {
+  outline: 1px solid #ccc;
+  padding: 8px 16px;
+}
+.results__header {
+  margin-bottom: 24px;
+}
